@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.liansauw_cone.notulen",
+        "sha256_cert_fingerprints": ["F9:DE:76:27:36:B2:D5:78:62:FA:3B:B7:90:F8:D8:6B:A8:BC:85:69:DC:1A:16:26:95:20:53:5E:AC:50:37:07"]
+      }
+    }]
